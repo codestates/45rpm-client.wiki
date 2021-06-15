@@ -1,3 +1,10 @@
 - [Home](https://github.com/codestates/45rpm-client/wiki)
 - Team
   - [Team rule](https://github.com/codestates/45rpm-client/wiki/Team-rule)
+  - [Team Member](https://github.com/codestates/45rpm-client/wiki/Team-member)
+- Project
+  - [Requirement](https://github.com/codestates/45rpm-client/wiki/Requirement)
+  - [Tech Stack](https://github.com/codestates/45rpm-client/wiki/Tech-Stack)
+  - [Wire frame & Mock-up design](https://github.com/codestates/45rpm-client/wiki/Mock-up-design-with-Wire-frame)
+  - [Schema & API](https://github.com/codestates/45rpm-client/wiki/Schema-and-API)
+  - [Flow Chart](https://github.com/codestates/45rpm-client/wiki/Flow-Chart)
