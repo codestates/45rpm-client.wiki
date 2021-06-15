@@ -41,6 +41,10 @@
 - 커스텀페이지
     - Songlist input 키보드 입력에 따른 UX 기능 구현
 
+### **[For Team]**
+
+- 좋은 팀원들을 만나 4주간 즐겁게 코딩했습니다
+
 </details>
 
 <details>
