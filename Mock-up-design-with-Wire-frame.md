@@ -1,6 +1,6 @@
 ## Wire Frame
 <details>
-<summary> Front End Wire Frame</summary>
+ Front End Wire Frame
 <div markdown="1">       
   <img width="1290" alt="front flow" src="https://user-images.githubusercontent.com/76784946/122068513-6ea4a200-ce2f-11eb-9b5f-f44cff6087e2.png">
 </div>
