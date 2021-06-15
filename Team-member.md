@@ -1,5 +1,5 @@
 오우영
-<detail>
+<details>
 ### **[FRONT-END]**
 
 - 클라이언트 개발 환경 구축
@@ -34,4 +34,4 @@
     - 관리자일때 한번 답변을 달았던 글을 수정시 그 이후 요청은 update axios를 보내도록 설정
 - 커스텀페이지
     - Songlist input 키보드 입력에 따른 UX 기능 구현
-</detail>
+</details>
