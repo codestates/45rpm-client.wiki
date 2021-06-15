@@ -1,6 +1,11 @@
 ## Mock-Up Design with Wire Frame
 
-**Mock-Up Design** : https://github.com/codestates/45rpm-client/wiki
+<br></br>
+
+**Mock-Up Design** : https://www.figma.com/file/rTB53VryFZ7C7UXd7QMFX0/45rpm?node-id=448%3A0
+
+**Wire Frame** : https://miro.com/app/board/o9J_lE6hDi0=/
+
 <details>
 <summary>Landing Pages</summary>
 <div markdown="3">
