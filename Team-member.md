@@ -147,7 +147,7 @@
 
 <summary>이재윤</summary> 
 
-**[BACK-END]**
+### **[BACK-END]**
 
 1. Express 기반 개발 환경 세팅
     - 전반적인 엔드포인트 기능 구현 (CRUD)
