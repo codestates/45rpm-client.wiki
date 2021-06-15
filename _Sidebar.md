@@ -1,0 +1,3 @@
+- [Home](https://github.com/codestates/45rpm-client/wiki)
+- Team
+  - [Team rule](https://github.com/codestates/45rpm-client/wiki/Team-rule)
