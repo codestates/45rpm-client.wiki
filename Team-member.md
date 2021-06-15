@@ -94,6 +94,10 @@
     - 문의 목록 Create, Read, Delete 기능 구현.
     - 문의 사용자 정보 얻어오는 axios 기능 구현. -react-router-dom을 이용한 상세 페이지 라우팅 기능 구현.
 
+### **[For Team]**
+
+- 
+
 </details>
 
 <details>
@@ -149,6 +153,10 @@
 - **데이터베이스**
     - mongoDB atlas를 이용해 cloud mongoDB 저장소 구성
 
+### **[For Team]**
+
+- 
+
 </details>
 
 <details>
@@ -195,5 +203,9 @@
     - 하단 라이브러리 CSS 수정
 - 공유페이지
     - 공유된 커스텀 정보 기반 개별 커스텀 렌더링
+
+### **[For Team]**
+
+- 
 
 </details>
