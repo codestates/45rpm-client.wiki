@@ -96,6 +96,10 @@
 
 <summary>박종혁</summary> 
 
+<br></br>
+
+> ## "괜찮습니다. 다 할 수 있습니다."
+
 ### [BACK-END]
 
 - **MongoDB및 mongoose 기반 개발 환경 세팅**
@@ -146,6 +150,10 @@
 <details>
 
 <summary>이재윤</summary> 
+
+<br></br>
+
+> ## "잠은 죽어서 자는겁니다"
 
 ### **[BACK-END]**
 
