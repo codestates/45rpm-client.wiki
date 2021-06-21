@@ -1,32 +1,116 @@
 ![Tech-Stack-final](https://user-images.githubusercontent.com/76784946/122067740-cabaf680-ce2e-11eb-98b2-08633c1057ab.png)
 
-    1. react-hooks/router-dom/color/tab
-    react를 이용하여 component를 작성하고 이를 재활용할 수 있다 component 유지보수에 용이하다 custom hook을 이용한 상태관리를 할 수 있다 react-router-dom을 통해 페이 
-    지 이동을 구현하였다 react-color를 통해 컬러박스를 만들고 LP커스터마이즈 페이지에서 LP색 변환 기능을 구현하였다 react-tab으로 LP커스터마이즈 페이지의 탭 기능을 구현하였다
+## 사용한 스택과 사용한 이유
+### [Front-End]
+**1. react-hooks/router-dom/color/tab**
+
+    react를 이용하여 component를 작성하고 이를 재활용할 수 있다 component 유지보수에 용이하다 
+    custom hook을 이용한 상태관리를 할 수 있다 
+    react-router-dom을 통해 페이지 이동을 구현하였다 
+    react-color를 통해 컬러박스를 만들고 LP커스터마이즈 페이지에서 LP색 변환 기능을 구현하였다 
+    react-tab으로 LP커스터마이즈 페이지의 탭 기능을 구현하였다
 
 
 
-    2. ckeditor
+**2. ckeditor**
+
     문의 페이지에서 문의 작성시 글쓰기 폼을 만드는데 이용하였다
 
+**3. redux/thunk/react-redux**
 
+    component간 props를 여러차례 전달하면서 유지보수가 힘들어지는 상황을 고려하여 redux를 사용해 state를 중앙관리화 하였다 
+    thunk middleware는 객체가 아니라 함수를 반환하는 action생성자를 만들 수 있고, 특정 action을 몇초 후에 실행하거나, 현재 상태에 따라 action이 실행되지 않게 할 수 있는 비동기 처리가 가능하기 때문에 사용하였다
 
-    3. redux/thunk/react-redux
-    component간 props를 여러차례 전달하면서 유지보수가 힘들어지는 상황을 고려하여 redux를 사용해 state를 중앙관리화 하였다 thunk middleware는 객체가 아니라 함수를 반환하는 
-    action생성자를 만들 수 있고, 특정 action을 몇초 후에 실행하거나, 현재 상태에 따라 action이 실행되지 않게 할 수 있는 비동기 처리가 가능하기 때문에 사용하였다
+**4. sass/scss**
 
-
-
-    4. sass/scss
     css에서 하지 못하는 부모-자식 div간 계층화를 명확하게 보여줄 수 있다 공통적으로 사용하는 css요소를 한번에 처리하는데 용이하다
 
+**5. styled component**
 
-
-    5. styled component
     sass나 css에서 사용하는 class name을 배제함으로써, 코드상의 component를 확인하기 간결하게 만들어준다 css 코드가 전역으로 중첩되지 않도록 만들어 주는 장점이 있다
 
+**6. axios**
 
+    axios는 automatic json data transform이 가능하고, IE11과 같은 브라우저까지 지원할 수 있기 때문에 사용하였다 
+    response timeout기능이 있기 때문에 통신상의 요청이 delay때 발생하는 에러에 대해서 대응할 수 있다
 
-    6. axios
-    axios는 automatic json data transform이 가능하고, IE11과 같은 브라우저까지 지원할 수 있기 때문에 사용하였다 response timeout기능이 있기 때문에 통신상의 요청이 
-    delay때 발생하는 에러에 대해서 대응할 수 있다
+***
+### [Back-End]
+**1. node JS**
+
+    단일 쓰레드 기반 비동기 방식으로 처리되기 때문에 여러 요청에 대해 부하를 줄여 처리할 수 있다
+    java script만 알고 있어도 쉽게 서버 구성이 가능하다
+    구글에서 v8엔진에 대한 꾸준한 업데이트가 진행되어 지속적인 성능 향상이 가능하다
+
+**2. Express**
+
+    node js를 통해 쉽게 서버를 구성할 수 있다
+    미들웨어를 통해 필요한 지점에서 원하는 코드를 실행하도록 만들 수 있다
+    요청 url과 method에 따라 쉽게 라우팅 분기를 처리할 수 있다
+    mvc패턴 작성에 용이하다
+
+**3. mongoose**
+
+    스키마와 모델을 정의하여 mongo DB의 document, collection과 대응시켜 데이터 값과 타입을 검증하여 처리가 가능하다
+    쿼리빌더를 통해 쉽게 쿼리문을 사용할 수 있다
+    
+**4. mongoDB**
+
+    document타입으로 데이터를 관리하기 때문에 데이터에 다른 필드값이 추가되어야 하는 경우 수정이나 확장면에서 sql기반의 db에 비해 자유롭다
+    분산 시스템을 이용해 데이터의 처리 속도가 기존 sql 방식의 db에 비해 빠르다
+    document가 생성될때 자동으로 objectId를 생성해주기 때문에 primary key가 중복되어 오류가 날 가능성이 매우 적다
+    
+**5. bcrypt**
+
+    단방향 암호화 처리를 통해 보안성이 크게 강화되었다
+    compare메소드를 통해 암호화된 데이터를 복호화 없이 직접 비교가 가능하다
+
+**6. jwt**
+
+    사설 토큰 발행을 통해 클라이언트에서 로그인과 같은 보안요청을 처리하는 로직을 작성할 수 있다
+    salt를 이용하여 정보에 대한 보안성을 향상시킬 수 있다
+    변조되거나 만료된 토큰에 대해 검증과정을 통해 유효한 토큰인지 판별할 수 있다
+
+***
+### [Deploy]
+**1. AWS EC2**
+
+    클라우드 서비스를 통해 본인이 직접 pc를 가지고 있지 않더라고 서비스를 제공할 수 있는 장점이 있다
+    특정 os나 버전의 ec2 서비스를 선택하여 규격화된 환경을 구성하는데 용이하다
+    어느 곳에서나 CLI를 통해 접속하여 유지 관리가 가능하다
+    원격 서버를 구성하여 실행할 때 서버의 종료없이 지속적인 서비스가 가능하다
+    
+**2. AWS S3**
+
+    정적 파일을 통해 안정성 있는 클라이언트 서비스가 가능하다
+    여러 시설에 나누어 저장되기 때문에 서비스의 안정성이 높다
+    ssl을 통해 데이터 전송이 이루어지므로 보안성이 좋다
+    S3 버킷에 변화가 있을 경우 이벤트 알람을 통해 확인하여 S3와 연계된 서비스를 이용할 때 유용하다
+    버킷에 빠른 업/다운로드가 가능하다
+
+**3. AWS Cloud Front**
+
+    CDN을 통해 엣지 로케이션에 캐싱되어 S3 부하를 줄이고 속도를 향상시킬 수 있다    
+    S3에 직접 액세스 하는 것보다 저렴한 비용으로 이용이 가능하다
+    서비스 제공시 커스텀 도메인을 사용할 수 있다
+    http로 구성된 연결을 AWS ACM을 통해 https연결로 구성할 수 있다
+
+**4. AWS Elastic Load Balancer**
+
+    과도한 트래픽 발생시 이를 분산시켜 ec2의 부하를 줄여준다
+    health check를 통해 ec2상태 관리를 할 수 있다
+    AWS ACM을 통해 ec2에서의 https연결을 가능하게 해준다
+    저비용으로 고가용성의 서비스 구축이 가능하다
+
+**5. AWS Route53**
+
+    GSLB를 통해 접속 지역에 상관없이 서비스 이용을 가능하게 해주고 과도한 트래픽 발생시 이를 분산시켜 부하를 줄여준다
+    제공되는 네임서버를 통해 쉽게 연결을 구성하고 접속 속도가 빠르다
+    레코드의 별칭을 등록해 서버와 클라이언트 라우팅을 한번에 관리할 수 있다
+    포트 모니터링을 통해 상태관리를 할 수 있다
+    
+**6. Mongo DB Atlas**
+
+    클라우드 서비스를 통해 어느 환경에서나 접속하여 db관리가 가능하다
+    metrics기능을 통해 gui형태로 db를 쉽게 모니터링 할 수 있다
+    안정적인 db 서비스 제공이 가능하다
